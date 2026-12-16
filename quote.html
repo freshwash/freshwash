@@ -6,24 +6,32 @@
 <title>Get a Quote — Fresh Wash</title>
 <meta name="description" content="Get a free, no-pressure quote from Fresh Wash. Call, text, or email — we'll get back to you within 24 hours.">
 
-<!-- Open Graph (Facebook, LinkedIn, etc.) -->
+<!-- Open Graph (Facebook, LinkedIn, etc.): URLs point at the live GitHub Pages site -->
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://freshwashmi.com/quote">
+<meta property="og:url" content="https://freshwash.github.io/freshwash/quote.html">
 <meta property="og:site_name" content="Fresh Wash">
 <meta property="og:title" content="Get a Free Quote — Fresh Wash">
 <meta property="og:description" content="Get a free, no-pressure quote from Fresh Wash. Call, text, or email — we'll get back to you within 24 hours.">
-<meta property="og:image" content="https://freshwashmi.com/preview.jpg">
+<meta property="og:image" content="https://freshwash.github.io/freshwash/preview.jpg">
+<meta property="og:image:alt" content="Clean, pale beige vinyl siding under a white gutter and vented soffit, with blue sky above.">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Get a Free Quote — Fresh Wash">
 <meta name="twitter:description" content="Get a free, no-pressure quote from Fresh Wash. Call, text, or email — we'll get back to you within 24 hours.">
-<meta name="twitter:image" content="https://freshwashmi.com/preview.jpg">
+<meta name="twitter:image" content="https://freshwash.github.io/freshwash/preview.jpg">
+<meta name="twitter:image:alt" content="Clean, pale beige vinyl siding under a white gutter and vented soffit, with blue sky above.">
 
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@300;500;700;800&display=swap" rel="stylesheet">
+<!-- The one official address for this page, and how much of it other sites see when visitors follow a link -->
+<link rel="canonical" href="https://freshwash.github.io/freshwash/quote.html">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+<!-- Skip link: hidden until it gets keyboard focus, then shows as the blue pill button -->
+<a class="skip-link btn-primary" href="#main">Skip to main content</a>
 
 <nav>
   <a href="index.html" class="logo" style="text-decoration:none;">fresh<span>wash</span></a>
@@ -35,6 +43,8 @@
   </div>
 </nav>
 
+<!-- main: target of the skip link -->
+<main id="main">
 <section class="quote-page">
   <h1>Let's get you a quote</h1>
   <p class="subtitle">Reach out directly — we'll get back to you fast.</p>
@@ -61,12 +71,17 @@
 
   <a href="index.html" class="back-link">← Back to home</a>
 </section>
+</main>
 
 <footer>
   <div class="footer-top">
     <div class="logo">fresh<span>wash</span></div>
+    <!-- Phone and email, in the footer's existing text style -->
+    <div><a href="tel:+12484038104">(248) 403-8104</a> · <a href="mailto:freshwashmi@gmail.com">freshwashmi@gmail.com</a></div>
     <div>© 2026 Fresh Wash. All rights reserved.</div>
   </div>
+  <!-- Site policy pages, same footer text style -->
+  <div><a href="privacy.html">Privacy</a> · <a href="accessibility.html">Accessibility</a></div>
 </footer>
 
 <script src="script.js"></script>
