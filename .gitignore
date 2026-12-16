@@ -6,6 +6,9 @@ freshwash.md
 # Local Claude Code settings
 .claude/settings.local.json
 
+# Review screenshots and other working files from Claude Code sessions
+Claude outputs/
+
 # Windows clutter
 Thumbs.db
 desktop.ini
