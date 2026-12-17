@@ -635,6 +635,8 @@ footer a:hover, footer a:focus-visible { color: var(--blue-text); } /* small tex
   .contact-section { padding: 60px 24px 80px; }
   .contact-grid { grid-template-columns: 1fr; }
   .cta-section { padding: 60px 24px; }
+  /* 404 page: stack the two buttons, one per row, so their labels stay on one line */
+  .hero-ctas-stack { flex-direction: column; align-items: center; }
   .faq-section { padding: 60px 24px 80px; }
   footer { padding: 24px; }
   .footer-top { flex-direction: column; gap: 8px; }
