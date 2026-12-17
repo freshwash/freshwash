@@ -49,9 +49,6 @@ Twitter tags, image alt text, and any structured data. Search the whole repo for
   so they can't be committed by accident. Ask Kujo before adding any of them to `imgs/`.
 - Strip all metadata (especially GPS) and resize to 1600px on the long edge before committing any photo.
 
-## Known issues (Dec 2026 audit)
-- The header and footer show the plain text "freshwash" where a logo belongs. Waiting on a logo file.
-
 ## Hosting: GitHub Pages
 - Don't create `_headers` or `_redirects`. Those are Cloudflare-only and GitHub Pages ignores them.
 - Pushing to `main` publishes the live site. Only push after Kujo approves.
@@ -68,7 +65,10 @@ Twitter tags, image alt text, and any structured data. Search the whole repo for
   card links), --blue-dark #0f4bbf (hover), --mint #00d6a1 (accent; CTA on dark bg),
   --gray-100 → --gray-900, --dark #0d1117
 - Text gray: --gray-500 #696f7b for body text on light backgrounds (WCAG AA); --gray-400 #8b93a3 only on the dark CTA band
-- Fonts: Outfit 700/800 for headings, labels, logo; DM Sans for body (self-hosted in `fonts/`, OFL)
+- Fonts: Outfit 700/800 for headings and labels; DM Sans for body (self-hosted in `fonts/`, OFL)
+- Logo: `imgs/logo-on-light.png` in the header (48px tall; its layout box stays 38px so the nav height doesn't change)
+  and footer (40px). `imgs/logo-on-dark.png` is for dark backgrounds. Favicons and the apple-touch icon are in `imgs/`.
+  `preview.jpg` (the link-preview image) is the logo on navy. Don't re-encode the logo files.
 - Shape: 16px card radius (--radius), 100px pill buttons, 14px icon tiles
 - Shadows: --shadow at rest, --shadow-lg on hover
 - Sections: 80px/48px padding → 60px/24px under 768px; 900px max content width;
