@@ -60,22 +60,17 @@ Twitter tags, image alt text, and any structured data. Search the whole repo for
   one here. Search engines are allowed by default; sitemap.xml gets submitted in Search Console.
 - `404.html` is served at any missing path, so every link and asset in it uses a full URL.
 
-## Design system
-- Colors: --blue #1a6bff (primary: buttons, borders, icons), --blue-text #1a5fe0 (small blue text: section labels,
-  card links), --blue-dark #0f4bbf (hover), --mint #00d6a1 (accent; CTA on dark bg),
-  --gray-100 → --gray-900, --dark #0d1117
-- Text gray: --gray-500 #696f7b for body text on light backgrounds (WCAG AA); --gray-400 #8b93a3 only on the dark CTA band
-- Fonts: Outfit 700/800 for headings and labels; DM Sans for body (self-hosted in `fonts/`, OFL)
-- Logo: `imgs/logo-on-light.png` in the header (48px tall; its layout box stays 38px so the nav height doesn't change)
-  and footer (40px). `imgs/logo-on-dark.png` is for dark backgrounds. Favicons and the apple-touch icon are in `imgs/`.
-  `preview.jpg` (the link-preview image) is the logo on navy. Don't re-encode the logo files.
-- Shape: 16px card radius (--radius), 100px pill buttons, 14px icon tiles
-- Shadows: --shadow at rest, --shadow-lg on hover
-- Sections: 80px/48px padding → 60px/24px under 768px; 900px max content width;
-  backgrounds alternate white / gray-100; final CTA on --dark
-- Section header: uppercase blue .section-label (3px tracking) + Outfit 800 .section-title
-- Cards: gray-100 bg, 2px transparent border → blue border + white bg + 4px lift on hover; keyboard focus uses the hover look
-- Service icon tiles (bg / icon): Pressure Washing #dbeafe / #1a6bff, Landscaping #d1fae5 / #059669,
-  Junk Removal var(--gray-200) / var(--gray-700), Permanent Lighting #fef3c7 / #d97706
-- Icons: inline Feather/Lucide-style outline SVG, 24px, stroke-width 2
-- One breakpoint: 768px
+## Design system (December 2026, colors from the logo)
+- Everything is in `style.css`: tokens at the top, shared pieces, homepage sections, inner pages, breakpoints.
+- Colors: --navy #101d33, --navy-light #22365a, --green #92b84e (fills, text on navy), --green-dark #4c6a1c (small
+  green text on white), --tint #eef3e4, --body #46505f (body text on light backgrounds). Green never carries white text.
+- Fonts, self-hosted in `fonts/` (OFL): Barlow Condensed 800 italic, uppercase, for big headings; DM Sans for the rest.
+- Flat and square: 4px button corners, no shadows, no gradients except the dark fade behind text on photos.
+- No icon tiles, emojis, pill badges or small labels above headings. Use a real job photo, or solid color until there is one.
+- Before and after photos sit side by side, labeled, with nothing to open. No drag slider: the shots don't line up.
+- Buttons: `.btn` (green) and `.btn--navy` on green. Every quote button goes to `quote.html`.
+- Nav and footer are the same on every page; change them on all five. `404.html` uses full URLs.
+- Logo: `imgs/logo-on-light.png` in the header (48px tall), `imgs/logo-on-dark.png` in the navy footer. Favicons are in
+  `imgs/`. `preview.jpg` is the link-preview image. Don't re-encode the logo files.
+- Photos: pages load the `-800.webp` copies; the full JPG opens when a gallery photo is clicked.
+- Breakpoints: 1000px, 768px, 480px

@@ -1,9 +1,8 @@
 /*
- * Fresh Wash site script (loaded on index.html and quote.html).
+ * Fresh Wash site script (loaded on index.html only).
  * - Lightbox: full-size view of a homepage job photo.
  * - FAQ accordion.
  * - Keyboard support for the div-based toggles (role="button").
- * Every function checks that its elements exist, because quote.html has no lightbox or FAQ.
  */
 
 // Photo button that opened the lightbox, so focus can go back to it on close.

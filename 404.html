@@ -18,44 +18,69 @@
 </head>
 <body>
 
-<!-- Skip link: hidden until it gets keyboard focus, then shows as the blue pill button -->
-<a class="skip-link btn-primary" href="#main">Skip to main content</a>
+<!-- Skip link: hidden until it gets keyboard focus, then shows as the green button -->
+<a class="skip-link btn" href="#main">Skip to main content</a>
 
 <!-- Same nav as quote.html, with full URLs -->
 <nav>
-  <a href="https://freshwash.github.io/freshwash/" class="logo" style="text-decoration:none;"><img src="https://freshwash.github.io/freshwash/imgs/logo-on-light.png" alt="Fresh Wash" width="373" height="302"></a>
+  <a href="https://freshwash.github.io/freshwash/" class="logo"><img src="https://freshwash.github.io/freshwash/imgs/logo-on-light.png" alt="Fresh Wash" width="373" height="302"></a>
   <div class="nav-links">
     <a href="https://freshwash.github.io/freshwash/#services">Services</a>
-    <a href="https://freshwash.github.io/freshwash/#about">About</a>
+    <a href="https://freshwash.github.io/freshwash/#work">Our work</a>
+    <a href="https://freshwash.github.io/freshwash/#why">Why us</a>
     <a href="https://freshwash.github.io/freshwash/#faq">FAQ</a>
+    <!-- Phone: number on desktop, round icon button on phones -->
+    <a href="tel:+12484038104" class="nav-phone" aria-label="Call Fresh Wash, (248) 403-8104"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.87a16 16 0 0 0 5.14 5.14l1.96-1.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.02z"/></svg><span>(248) 403-8104</span></a>
     <a href="https://freshwash.github.io/freshwash/quote.html" class="nav-cta">Get a Quote</a>
   </div>
 </nav>
 
 <!-- main: target of the skip link -->
 <main id="main">
-<section class="quote-page">
-  <h1>Page not found</h1>
-  <p class="subtitle">The page you're looking for isn't here. It may have moved.</p>
-  <!-- Same buttons as the hero; hero-ctas-stack stacks them on phones (style.css), where their text would wrap -->
-  <div class="hero-ctas hero-ctas-stack">
-    <a href="https://freshwash.github.io/freshwash/" class="btn-primary">Go to the homepage</a>
-    <a href="https://freshwash.github.io/freshwash/quote.html" class="btn-secondary">Get a Quote</a>
+<section class="page-head page-head--tall">
+  <div class="wrap">
+    <h1>Page not found</h1>
+    <p>The page you're looking for isn't here. It may have moved.</p>
+    <div class="top-ctas">
+      <a href="https://freshwash.github.io/freshwash/" class="btn">Go to the homepage</a>
+      <a href="https://freshwash.github.io/freshwash/quote.html" class="top-phone">Get a quote</a>
+    </div>
   </div>
 </section>
 </main>
 
-<footer>
-  <div class="footer-top">
-    <div class="logo"><img src="https://freshwash.github.io/freshwash/imgs/logo-on-light.png" alt="Fresh Wash" width="373" height="302"></div>
-    <!-- Phone and email, in the footer's existing text style -->
-    <div><a href="tel:+12484038104">(248) 403-8104</a> · <a href="mailto:freshwashmi@gmail.com">freshwashmi@gmail.com</a></div>
-    <div>© 2026 Fresh Wash. All rights reserved.</div>
+<!-- Footer: contact, services and socials in columns, policies and credit on the last line -->
+<footer class="foot">
+  <div class="wrap foot-cols">
+    <div class="foot-brand">
+      <img src="https://freshwash.github.io/freshwash/imgs/logo-on-dark.png" alt="Fresh Wash" width="373" height="302" loading="lazy">
+      <p>Exterior services in Oakland County, Michigan.</p>
+    </div>
+    <div>
+      <h2>Contact</h2>
+      <a class="foot-phone" href="tel:+12484038104">(248) 403-8104</a>
+      <a href="mailto:freshwashmi@gmail.com">freshwashmi@gmail.com</a>
+      <a href="https://freshwash.github.io/freshwash/quote.html">Get a free quote</a>
+    </div>
+    <div>
+      <h2>Services</h2>
+      <a href="https://freshwash.github.io/freshwash/#services">Pressure washing</a>
+      <a href="https://freshwash.github.io/freshwash/#services">Landscaping</a>
+      <a href="https://freshwash.github.io/freshwash/#services">Junk removal</a>
+      <a href="https://freshwash.github.io/freshwash/#services">Permanent lighting</a>
+    </div>
+    <div class="foot-social">
+      <h2>Follow our work</h2>
+      <a href="https://facebook.com/freshwashmi" target="_blank" rel="noopener"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>Facebook</a>
+      <a href="https://instagram.com/freshwashmi" target="_blank" rel="noopener"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>Instagram</a>
+      <a href="https://tiktok.com/@freshwashmi" target="_blank" rel="noopener"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z"/></svg>TikTok</a>
+      <a href="https://youtube.com/@freshwashmi" target="_blank" rel="noopener"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>YouTube</a>
+    </div>
   </div>
-  <!-- Site policy pages, same footer text style -->
-  <div><a href="https://freshwash.github.io/freshwash/privacy.html">Privacy</a> · <a href="https://freshwash.github.io/freshwash/accessibility.html">Accessibility</a></div>
-  <!-- Site credit, same footer text style -->
-  <div><a href="https://createdbykujo.dev">Built by createdbykujo</a></div>
+  <div class="wrap foot-end">
+    <span>© 2026 Fresh Wash. All rights reserved.</span>
+    <span><a href="https://freshwash.github.io/freshwash/privacy.html">Privacy</a> <a href="https://freshwash.github.io/freshwash/accessibility.html">Accessibility</a> <a href="https://createdbykujo.dev">Built by createdbykujo</a></span>
+  </div>
 </footer>
 
 </body>
