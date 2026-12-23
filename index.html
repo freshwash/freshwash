@@ -76,27 +76,25 @@
 <!-- main: everything between the nav and the footer (target of the skip link) -->
 <main id="main">
 
-<!-- Hero: what, where, one main button, and a real job beside it -->
+<!-- Hero: what, where, one main button, and a real job shown before and after, edge to edge -->
 <section class="top">
-  <div class="top-inner">
-    <div class="top-text">
-      <h1>Oakland County homes, <em>made fresh.</em></h1>
-      <p>Pressure washing, landscaping, junk removal, and permanent lighting. Everything between your front door and the curb.</p>
-      <div class="top-ctas">
-        <a href="quote.html" class="btn-primary">Get a Free Quote</a>
-        <a href="#work" class="btn-secondary">See Our Work</a>
-      </div>
+  <div class="top-text">
+    <h1>Oakland County homes, <em>made fresh.</em></h1>
+    <p>Pressure washing, landscaping, junk removal, and permanent lighting. Everything between your front door and the curb.</p>
+    <div class="top-ctas">
+      <a href="quote.html" class="btn">Get a Free Quote</a>
+      <a href="tel:+12484038104" class="top-phone">or call (248) 403-8104</a>
     </div>
-    <div class="top-photos">
-        <button type="button" class="photo" data-full="imgs/wash-siding-2_after.jpg">
-          <img src="imgs/wash-siding-2_after-800.webp" alt="The same side of the house after washing: the white siding and chimney are clean, with the green streaks gone." width="800" height="1067">
-          <span class="photo-tag">After</span>
-        </button>
+  </div>
+  <div class="top-photos">
         <button type="button" class="photo" data-full="imgs/wash-siding-2_before.jpg">
           <img src="imgs/wash-siding-2_before-800.webp" alt="White vinyl siding on the side of a two-story house and its tall chimney, with patches of green streaks across the walls and the chimney." width="800" height="1067">
           <span class="photo-tag">Before</span>
         </button>
-    </div>
+        <button type="button" class="photo" data-full="imgs/wash-siding-2_after.jpg">
+          <img src="imgs/wash-siding-2_after-800.webp" alt="The same side of the house after washing: the white siding and chimney are clean, with the green streaks gone." width="800" height="1067">
+          <span class="photo-tag">After</span>
+        </button>
   </div>
 </section>
 
@@ -104,60 +102,18 @@
      TODO(kujo): add the Google rating with a link to the profile, and "Insured", once the owner confirms both. -->
 <section class="strip" aria-label="What to expect">
   <ul>
-    <li><strong>Free</strong> estimates</li>
-    <li><strong>24-hour</strong> quote turnaround</li>
-    <li><strong>No</strong> contracts</li>
-    <li><strong>Locally</strong> owned and operated</li>
+    <li>Free estimates</li>
+    <li>Quotes within 24 hours</li>
+    <li>No contracts</li>
+    <li>Locally owned</li>
   </ul>
 </section>
 
-<!-- Services. Cards with job photos jump to the gallery; the others go to the quote page.
-     TODO(kujo): junk removal and permanent lighting need a real job photo each. -->
-<section class="band band--gray" id="services">
-  <div class="wrap">
-    <h2 class="section-title">What we do</h2>
-    <div class="svcs">
-    <a class="svc svc--wash" href="#work">
-      <div class="svc-top"><img src="imgs/wash-porch_after-800.webp" alt="" width="800" height="1067" loading="lazy"></div>
-      <div class="svc-body">
-        <h3>Pressure Washing</h3>
-        <p>Patios, walkways, and siding. High pressure where it's safe, soft wash where it's not.</p>
-        <span class="svc-cta">See the results</span>
-      </div>
-    </a>
-    <a class="svc svc--land" href="#work-landscaping">
-      <div class="svc-top"><img src="imgs/landscape-wall_after-800.webp" alt="" width="800" height="1067" loading="lazy"></div>
-      <div class="svc-body">
-        <h3>Landscaping</h3>
-        <p>Yard and landscaping work around your home. Tell us what you need and we'll put together a quote.</p>
-        <span class="svc-cta">See the results</span>
-      </div>
-    </a>
-    <a class="svc svc--junk" href="quote.html">
-      <div class="svc-top"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
-      <div class="svc-body">
-        <h3>Junk Removal</h3>
-        <p>Got stuff that needs to go? Tell us what it is and we'll put together a quote.</p>
-        <span class="svc-cta">Ask about it</span>
-      </div>
-    </a>
-    <a class="svc svc--light" href="quote.html">
-      <div class="svc-top"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg></div>
-      <div class="svc-body">
-        <h3>Permanent Lighting</h3>
-        <p>Permanent exterior lighting for your home. Ask us about options.</p>
-        <span class="svc-cta">Ask about it</span>
-      </div>
-    </a>
-    </div>
-  </div>
-</section>
-
-<!-- Before and after gallery. Each photo opens full size (openLightbox in script.js). -->
+<!-- Before and after gallery: both photos side by side, nothing to open.
+     Clicking one still shows it full size (openLightbox in script.js). -->
 <section class="band" id="work">
   <div class="wrap">
-    <h2 class="section-title">Before and after</h2>
-    <p class="lead">Real jobs, our own photos. Tap any one to see it full size.</p>
+    <h2>See the difference</h2>
     <div class="jobs">
     <figure class="job">
       <div class="job-pair">
@@ -215,13 +171,52 @@
   </div>
 </section>
 
-<!-- Why us, and the three steps beside it.
-     TODO(kujo): "Meet the owner" goes above this once there's a photo, a first name and a line in the owner's words.
+<!-- Services: photo tiles where there's a job photo, solid color where there isn't one yet.
+     TODO(kujo): junk removal and permanent lighting need a real job photo each. -->
+<section class="band band--navy" id="services">
+  <div class="wrap">
+    <h2>What we do</h2>
+    <div class="tiles">
+    <a class="tile tile--wash" href="quote.html">
+      <img src="imgs/wash-porch_after-800.webp" alt="" width="800" height="1067" loading="lazy">
+      <div class="tile-text">
+        <h3>Pressure washing</h3>
+        <p>Patios, walkways, and siding. High pressure where it's safe, soft wash where it's not.</p>
+        <span class="tile-cta">Get a quote</span>
+      </div>
+    </a>
+    <a class="tile tile--land" href="quote.html">
+      <img src="imgs/landscape-wall_after-800.webp" alt="" width="800" height="1067" loading="lazy">
+      <div class="tile-text">
+        <h3>Landscaping</h3>
+        <p>Yard and landscaping work around your home. Tell us what you need.</p>
+        <span class="tile-cta">Get a quote</span>
+      </div>
+    </a>
+    <a class="tile tile--junk" href="quote.html">
+      <div class="tile-text">
+        <h3>Junk removal</h3>
+        <p>Got stuff that needs to go? Tell us what it is and we'll put together a quote.</p>
+        <span class="tile-cta">Get a quote</span>
+      </div>
+    </a>
+    <a class="tile tile--light" href="quote.html">
+      <div class="tile-text">
+        <h3>Permanent lighting</h3>
+        <p>Permanent exterior lighting for your home. Ask us about options.</p>
+        <span class="tile-cta">Get a quote</span>
+      </div>
+    </a>
+    </div>
+  </div>
+</section>
+
+<!-- TODO(kujo): "Meet the owner" goes above this once there's a photo, a first name and a line in the owner's words.
      TODO(kujo): Google reviews go below it once real ones exist, with permission and a link to each. -->
-<section class="band band--gray" id="why">
+<section class="band" id="why">
   <div class="wrap why">
     <div>
-      <h2 class="section-title">Why Fresh Wash?</h2>
+      <h2>Why Fresh Wash?</h2>
       <dl class="reasons">
         <dt>The right pressure for the surface</dt>
         <dd>High pressure for concrete and pavers, soft wash for siding, wood, and more delicate areas.</dd>
@@ -231,21 +226,20 @@
         <dd>Get a free quote, and decide from there.</dd>
       </dl>
     </div>
-    <div class="steps-card">
+    <div>
       <h2>How it works</h2>
-      <ol>
+      <ol class="steps">
         <li><h3>Get in touch</h3><p>Call, text, or email and tell us what you need.</p></li>
         <li><h3>We show up</h3><p>Our crew arrives on time with everything needed.</p></li>
         <li><h3>Fresh results</h3><p>Walk outside to a home that looks brand new.</p></li>
       </ol>
-      <a href="quote.html" class="btn-primary">Get a Free Quote</a>
     </div>
   </div>
 </section>
 
-<section class="band" id="faq">
+<section class="band band--tint" id="faq">
   <div class="wrap faq-wrap">
-    <h2 class="section-title">Common questions</h2>
+    <h2>Common questions</h2>
   <!-- Each question is a keyboard-focusable toggle (Enter/Space handled in script.js);
        toggleFaq keeps aria-expanded in sync and sizes the open answer to fit its text. -->
   <div class="faq-list">
@@ -288,36 +282,48 @@
   </div>
 </section>
 
-<!-- Final call to action, with the phone number for people who would rather call -->
-<section class="cta-section" id="contact">
-  <h2>Ready for a fresh start?</h2>
-  <p>Tell us what you need done and we'll get back to you within 24 hours.</p>
-  <div class="end-ctas">
-    <a href="quote.html" class="btn-primary">Get My Free Quote</a>
-    <a href="tel:+12484038104" class="end-phone"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.87a16 16 0 0 0 5.14 5.14l1.96-1.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.02z"/></svg>(248) 403-8104</a>
-  </div>
-  <div class="follow">
-    <span>Follow our work</span>
-      <a href="https://facebook.com/freshwashmi" target="_blank" rel="noopener"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>Facebook</a>
-      <a href="https://instagram.com/freshwashmi" target="_blank" rel="noopener"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>Instagram</a>
-      <a href="https://tiktok.com/@freshwashmi" target="_blank" rel="noopener"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z"/></svg>TikTok</a>
-      <a href="https://youtube.com/@freshwashmi" target="_blank" rel="noopener"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>YouTube</a>
+<!-- Final call to action -->
+<section class="end" id="contact">
+  <div class="wrap end-inner">
+    <h2>Ready for a fresh start?</h2>
+    <a href="quote.html" class="btn btn--navy">Get a Free Quote</a>
   </div>
 </section>
 
 </main>
 
-<footer>
-  <div class="footer-top">
-    <div class="logo"><img src="imgs/logo-on-light.png" alt="Fresh Wash" width="373" height="302"></div>
-    <!-- Phone and email, in the footer's existing text style -->
-    <div><a href="tel:+12484038104">(248) 403-8104</a> · <a href="mailto:freshwashmi@gmail.com">freshwashmi@gmail.com</a></div>
-    <div>© 2026 Fresh Wash. All rights reserved.</div>
+<!-- Footer: contact, services and socials in columns, policies and credit on the last line -->
+<footer class="foot">
+  <div class="wrap foot-cols">
+    <div class="foot-brand">
+      <img src="imgs/logo-on-dark.png" alt="Fresh Wash" width="373" height="302" loading="lazy">
+      <p>Exterior services in Oakland County, Michigan.</p>
+    </div>
+    <div>
+      <h2>Contact</h2>
+      <a class="foot-phone" href="tel:+12484038104">(248) 403-8104</a>
+      <a href="mailto:freshwashmi@gmail.com">freshwashmi@gmail.com</a>
+      <a href="quote.html">Get a free quote</a>
+    </div>
+    <div>
+      <h2>Services</h2>
+      <a href="#services">Pressure washing</a>
+      <a href="#services">Landscaping</a>
+      <a href="#services">Junk removal</a>
+      <a href="#services">Permanent lighting</a>
+    </div>
+    <div class="foot-social">
+      <h2>Follow our work</h2>
+      <a href="https://facebook.com/freshwashmi" target="_blank" rel="noopener"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>Facebook</a>
+      <a href="https://instagram.com/freshwashmi" target="_blank" rel="noopener"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>Instagram</a>
+      <a href="https://tiktok.com/@freshwashmi" target="_blank" rel="noopener"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z"/></svg>TikTok</a>
+      <a href="https://youtube.com/@freshwashmi" target="_blank" rel="noopener"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>YouTube</a>
+    </div>
   </div>
-  <!-- Site policy pages, same footer text style -->
-  <div><a href="privacy.html">Privacy</a> · <a href="accessibility.html">Accessibility</a></div>
-  <!-- Site credit, same footer text style -->
-  <div><a href="https://createdbykujo.dev">Built by createdbykujo</a></div>
+  <div class="wrap foot-end">
+    <span>© 2026 Fresh Wash. All rights reserved.</span>
+    <span><a href="privacy.html">Privacy</a> <a href="accessibility.html">Accessibility</a> <a href="https://createdbykujo.dev">Built by createdbykujo</a></span>
+  </div>
 </footer>
 
 <!-- lightbox: shows one gallery photo full size, reusing that photo's alt text -->
