@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fresh Wash — Exterior Services in Oakland County</title>
+<meta name="description" content="Fresh Wash is a locally owned exterior services company in Oakland County, MI. Pressure washing, landscaping, junk removal, and permanent lighting. Get a free quote today.">
+
+<!-- Open Graph (Facebook, LinkedIn, etc.): URLs point at the live GitHub Pages site -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://freshwash.github.io/freshwash/">
+<meta property="og:site_name" content="Fresh Wash">
+<meta property="og:title" content="Fresh Wash — Exterior Services in Oakland County">
+<meta property="og:description" content="Pressure washing, landscaping, junk removal, and permanent lighting. Locally owned and operated. Get a free quote today.">
+<meta property="og:image" content="https://freshwash.github.io/freshwash/preview.jpg">
+<meta property="og:image:alt" content="Fresh Wash logo: a house outline and water drops above the words Fresh Wash, Exterior Cleaning, on navy.">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fresh Wash — Exterior Services in Oakland County">
+<meta name="twitter:description" content="Pressure washing, landscaping, junk removal, and permanent lighting. Locally owned and operated. Get a free quote today.">
+<meta name="twitter:image" content="https://freshwash.github.io/freshwash/preview.jpg">
+<meta name="twitter:image:alt" content="Fresh Wash logo: a house outline and water drops above the words Fresh Wash, Exterior Cleaning, on navy.">
+
+<!-- The one official address for this page, and how much of it other sites see when visitors follow a link -->
+<link rel="canonical" href="https://freshwash.github.io/freshwash/">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<!-- favicons (16, 32 and 48px PNG) and the home-screen icon for iPhone and iPad -->
+<link rel="icon" type="image/png" sizes="16x16" href="imgs/favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="imgs/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="imgs/favicon-48.png">
+<link rel="apple-touch-icon" href="imgs/apple-touch-icon.png">
+
+<!-- Structured data for search engines: known facts only (no address, hours, prices or ratings) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Fresh Wash",
+  "url": "https://freshwash.github.io/freshwash/",
+  "telephone": "+1-248-403-8104",
+  "email": "freshwashmi@gmail.com",
+  "areaServed": "Oakland County, MI",
+  "image": "https://freshwash.github.io/freshwash/preview.jpg",
+  "sameAs": [
+    "https://facebook.com/freshwashmi",
+    "https://instagram.com/freshwashmi",
+    "https://tiktok.com/@freshwashmi",
+    "https://youtube.com/@freshwashmi"
+  ]
+}
+</script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Skip link: hidden until it gets keyboard focus, then shows as the blue pill button -->
+<a class="skip-link btn-primary" href="#main">Skip to main content</a>
+
+<nav>
+  <div class="logo"><img src="imgs/logo-on-light.png" alt="Fresh Wash" width="373" height="302"></div>
+  <div class="nav-links">
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Socials</a>
+    <a href="quote.html" class="nav-cta">Get a Quote</a>
+  </div>
+</nav>
+
+<!-- main: everything between the nav and the footer (target of the skip link) -->
+<main id="main">
+
+<section class="hero">
+  <div class="hero-badge">Now Serving Your Area</div>
+  <h1>Your home's exterior, <em>made fresh.</em></h1>
+  <p>Pressure washing, landscaping, junk removal, and permanent lighting — everything between your front door and the curb.</p>
+  <!-- hero-ctas-stack: on phones the two buttons stack, one per row, so their labels stay on one line -->
+  <div class="hero-ctas hero-ctas-stack">
+    <a href="quote.html" class="btn-primary">Get a Free Quote</a>
+    <a href="#services" class="btn-secondary">See Services</a>
+  </div>
+</section>
+
+<section class="how-section">
+  <div class="section-label">How It Works</div>
+  <h2 class="section-title">Three steps to fresh</h2>
+  <div class="how-it-works">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-text">
+        <h3>Get in Touch</h3>
+        <p>Call or email us and we'll get you locked in — no contracts, no hassle.</p>
+      </div>
+    </div>
+    <div class="step-line"></div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-text">
+        <h3>We Show Up</h3>
+        <p>Our crew arrives on time with everything needed.</p>
+      </div>
+    </div>
+    <div class="step-line"></div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-text">
+        <h3>Fresh Results</h3>
+        <p>Walk outside to a home that looks brand new.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services-section" id="services">
+  <div class="section-label">Services</div>
+  <h2 class="section-title">What we do</h2>
+  <!-- Four services, 2x2 on desktop, one column on phones.
+       Cards with job photos open the before/after popup (openModal in script.js);
+       the others are plain links to the quote page. -->
+  <div class="service-cards">
+    <!-- Popup card: role/tabindex make it reachable with Tab; script.js opens it on Enter or Space -->
+    <div class="service-card" role="button" tabindex="0" aria-haspopup="dialog"
+         onclick="openModal('pressure')">
+      <div class="service-icon">
+        <!-- droplet -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+      </div>
+      <h3>Pressure Washing</h3>
+      <p>Patios, walkways, and siding — high pressure where it's safe, soft wash where it's not.</p>
+      <div class="card-cta">Learn more</div>
+    </div>
+    <!-- Popup card -->
+    <div class="service-card" role="button" tabindex="0" aria-haspopup="dialog"
+         onclick="openModal('landscaping')">
+      <div class="service-icon">
+        <!-- sprout -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+      </div>
+      <h3>Landscaping</h3>
+      <p>Yard and landscaping work around your home. Tell us what you need and we'll put together a quote.</p>
+      <div class="card-cta">Learn more</div>
+    </div>
+    <!-- Link card: no photos yet, so the whole card goes to the quote page -->
+    <a class="service-card" href="quote.html">
+      <div class="service-icon">
+        <!-- truck -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+      </div>
+      <h3>Junk Removal</h3>
+      <p>Got stuff that needs to go? Tell us what it is and we'll put together a quote.</p>
+      <div class="card-cta">Ask about it</div>
+    </a>
+    <!-- Link card -->
+    <a class="service-card" href="quote.html">
+      <div class="service-icon">
+        <!-- lightbulb -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+      </div>
+      <h3>Permanent Lighting</h3>
+      <p>Permanent exterior lighting for your home. Ask us about options.</p>
+      <div class="card-cta">Ask about it</div>
+    </a>
+  </div>
+</section>
+
+<section class="about-section" id="about">
+  <div class="about-inner">
+    <div class="about-content">
+      <div class="section-label">About</div>
+      <h2 class="section-title">Why Fresh Wash?</h2>
+      <p class="about-text">
+        Fresh Wash is a locally owned exterior services company dedicated to making your home look its best from the outside in. Today that means pressure washing, landscaping, junk removal, and permanent lighting.
+        <br><br>
+        We're reliable, affordable, and obsessed with results. No contracts, no hassle — just a cleaner home.
+      </p>
+    </div>
+    <div class="about-stats">
+      <div class="stat-card">
+        <div class="stat-num">Free</div>
+        <div class="stat-label">Estimates</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">No</div>
+        <div class="stat-label">Contracts</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">Local</div>
+        <div class="stat-label">Owned & Operated</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">24hr</div>
+        <div class="stat-label">Quote Turnaround</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq-section" id="faq">
+  <div class="section-label">FAQ</div>
+  <h2 class="section-title">Common questions</h2>
+  <!-- Each question is a keyboard-focusable toggle (Enter/Space handled in script.js);
+       toggleFaq keeps aria-expanded in sync and sizes the open answer to fit its text. -->
+  <div class="faq-list">
+    <div class="faq-item" onclick="toggleFaq(this)">
+      <div class="faq-question" role="button" tabindex="0" aria-expanded="false" aria-controls="faq-a1">
+        <span>Will pressure washing damage my property?</span>
+        <span class="faq-toggle">+</span>
+      </div>
+      <div class="faq-answer" id="faq-a1">Not with us. We adjust pressure based on the surface — high pressure for concrete and pavers, soft wash for siding, wood, and more delicate areas. We know what each surface can handle and treat it accordingly.</div>
+    </div>
+    <div class="faq-item" onclick="toggleFaq(this)">
+      <div class="faq-question" role="button" tabindex="0" aria-expanded="false" aria-controls="faq-a2">
+        <span>Do I need to be home during the service?</span>
+        <span class="faq-toggle">+</span>
+      </div>
+      <div class="faq-answer" id="faq-a2">No. As long as we have access to the area being cleaned, you don't need to be there. We'll send you before and after photos once the job is done.</div>
+    </div>
+    <div class="faq-item" onclick="toggleFaq(this)">
+      <div class="faq-question" role="button" tabindex="0" aria-expanded="false" aria-controls="faq-a3">
+        <span>What's the difference between pressure washing and soft washing?</span>
+        <span class="faq-toggle">+</span>
+      </div>
+      <div class="faq-answer" id="faq-a3">Pressure washing uses high-powered water to blast away heavy buildup — ideal for concrete, pavers, and driveways. Soft washing uses lower pressure paired with a cleaning solution to safely treat more delicate surfaces like siding, wood, and trim. We assess each job and use whichever method — or a combination of both — gets the best result without risking damage.</div>
+    </div>
+    <div class="faq-item" onclick="toggleFaq(this)">
+      <div class="faq-question" role="button" tabindex="0" aria-expanded="false" aria-controls="faq-a4">
+        <span>How often should I have my exterior cleaned?</span>
+        <span class="faq-toggle">+</span>
+      </div>
+      <div class="faq-answer" id="faq-a4">It depends on the surface. Patios and siding typically benefit from a cleaning once or twice a year, especially after winter. High-traffic or shaded areas tend to build up grime faster. We're happy to recommend a schedule after seeing your property.</div>
+    </div>
+    <div class="faq-item" onclick="toggleFaq(this)">
+      <div class="faq-question" role="button" tabindex="0" aria-expanded="false" aria-controls="faq-a5">
+        <span>What areas do you service?</span>
+        <span class="faq-toggle">+</span>
+      </div>
+      <div class="faq-answer" id="faq-a5">We currently service Oakland County. Reach out and we'll let you know if we cover your neighborhood — we're always expanding.</div>
+    </div>
+  </div>
+</section>
+
+<section class="contact-section" id="contact">
+  <div class="section-label">Socials</div>
+  <h2 class="section-title">Follow our work</h2>
+  <p class="contact-subtitle">Before & afters, results, and updates — see what we've been up to.</p>
+  <div class="contact-grid">
+
+    <a href="https://facebook.com/freshwashmi" target="_blank" rel="noopener" class="contact-card contact-card--facebook">
+      <div class="contact-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+      </div>
+      <div class="contact-info">
+        <span class="contact-method">Facebook</span>
+        <span class="contact-detail">@freshwashmi</span>
+      </div>
+    </a>
+
+    <a href="https://instagram.com/freshwashmi" target="_blank" rel="noopener" class="contact-card contact-card--instagram">
+      <div class="contact-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+      </div>
+      <div class="contact-info">
+        <span class="contact-method">Instagram</span>
+        <span class="contact-detail">@freshwashmi</span>
+      </div>
+    </a>
+
+    <a href="https://tiktok.com/@freshwashmi" target="_blank" rel="noopener" class="contact-card contact-card--tiktok">
+      <div class="contact-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z"/></svg>
+      </div>
+      <div class="contact-info">
+        <span class="contact-method">TikTok</span>
+        <span class="contact-detail">@freshwashmi</span>
+      </div>
+    </a>
+
+    <a href="https://youtube.com/@freshwashmi" target="_blank" rel="noopener" class="contact-card contact-card--youtube">
+      <div class="contact-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+      </div>
+      <div class="contact-info">
+        <span class="contact-method">YouTube</span>
+        <span class="contact-detail">@freshwashmi</span>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<section class="cta-section">
+  <h2>Ready for a fresh start?</h2>
+  <p>Get a free, no-pressure quote with a click of a button.</p>
+  <a href="quote.html" class="btn-primary">Get My Free Quote</a>
+</section>
+
+</main>
+
+<footer>
+  <div class="footer-top">
+    <div class="logo"><img src="imgs/logo-on-light.png" alt="Fresh Wash" width="373" height="302"></div>
+    <!-- Phone and email, in the footer's existing text style -->
+    <div><a href="tel:+12484038104">(248) 403-8104</a> · <a href="mailto:freshwashmi@gmail.com">freshwashmi@gmail.com</a></div>
+    <div>© 2026 Fresh Wash. All rights reserved.</div>
+  </div>
+  <!-- Site policy pages, same footer text style -->
+  <div><a href="privacy.html">Privacy</a> · <a href="accessibility.html">Accessibility</a></div>
+  <!-- Site credit, same footer text style -->
+  <div><a href="https://createdbykujo.dev">Built by createdbykujo</a></div>
+</footer>
+
+<!-- lightbox: shows one popup photo full size, reusing that photo's alt text -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Full-size photo" onclick="closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close photo">&times;</button>
+  <img id="lightboxImg" src="" alt="" onclick="event.stopPropagation()">
+</div>
+
+<!-- service popup: openModal() in script.js fills in the icon, text and before/after rows -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModal()" aria-label="Close">&times;</button>
+    <div class="modal-icon" id="modalIcon"></div>
+    <h3 id="modalTitle"></h3>
+    <p class="modal-desc" id="modalDesc"></p>
+    <!-- One row (a before and an after) per photo pair -->
+    <div class="modal-beforeafter" id="modalPhotos"></div>
+    <a href="quote.html" class="btn-primary">Get a Free Quote</a>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

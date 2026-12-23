@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Pages for search engines. Submit https://freshwash.github.io/freshwash/sitemap.xml in Google Search Console
+     (robots.txt can't point to it: GitHub Pages only reads robots.txt at freshwash.github.io/, which this repo doesn't serve). -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://freshwash.github.io/freshwash/</loc></url>
+  <url><loc>https://freshwash.github.io/freshwash/quote.html</loc></url>
+</urlset>

@@ -1,0 +1,14 @@
+# Private notes: never publish (this repo is public)
+CLAUDE.local.md
+HANDOFF.md
+freshwash.md
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# Review screenshots and other working files from Claude Code sessions
+Claude outputs/
+
+# Windows clutter
+Thumbs.db
+desktop.ini
