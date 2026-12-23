@@ -52,6 +52,8 @@
 </script>
 
 <link rel="stylesheet" href="style.css">
+<!-- homepage-only sections -->
+<link rel="stylesheet" href="home.css">
 </head>
 <body>
 
@@ -62,9 +64,11 @@
   <div class="logo"><img src="imgs/logo-on-light.png" alt="Fresh Wash" width="373" height="302"></div>
   <div class="nav-links">
     <a href="#services">Services</a>
-    <a href="#about">About</a>
+    <a href="#work">Our work</a>
+    <a href="#why">Why us</a>
     <a href="#faq">FAQ</a>
-    <a href="#contact">Socials</a>
+    <!-- Phone: number on desktop, round icon button on phones -->
+    <a href="tel:+12484038104" class="nav-phone" aria-label="Call Fresh Wash, (248) 403-8104"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.87a16 16 0 0 0 5.14 5.14l1.96-1.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.02z"/></svg><span>(248) 403-8104</span></a>
     <a href="quote.html" class="nav-cta">Get a Quote</a>
   </div>
 </nav>
@@ -72,134 +76,176 @@
 <!-- main: everything between the nav and the footer (target of the skip link) -->
 <main id="main">
 
-<section class="hero">
-  <div class="hero-badge">Now Serving Your Area</div>
-  <h1>Your home's exterior, <em>made fresh.</em></h1>
-  <p>Pressure washing, landscaping, junk removal, and permanent lighting — everything between your front door and the curb.</p>
-  <!-- hero-ctas-stack: on phones the two buttons stack, one per row, so their labels stay on one line -->
-  <div class="hero-ctas hero-ctas-stack">
-    <a href="quote.html" class="btn-primary">Get a Free Quote</a>
-    <a href="#services" class="btn-secondary">See Services</a>
-  </div>
-</section>
-
-<section class="how-section">
-  <div class="section-label">How It Works</div>
-  <h2 class="section-title">Three steps to fresh</h2>
-  <div class="how-it-works">
-    <div class="step">
-      <div class="step-num">1</div>
-      <div class="step-text">
-        <h3>Get in Touch</h3>
-        <p>Call or email us and we'll get you locked in — no contracts, no hassle.</p>
+<!-- Hero: what, where, one main button, and a real job beside it -->
+<section class="top">
+  <div class="top-inner">
+    <div class="top-text">
+      <h1>Oakland County homes, <em>made fresh.</em></h1>
+      <p>Pressure washing, landscaping, junk removal, and permanent lighting. Everything between your front door and the curb.</p>
+      <div class="top-ctas">
+        <a href="quote.html" class="btn-primary">Get a Free Quote</a>
+        <a href="#work" class="btn-secondary">See Our Work</a>
       </div>
     </div>
-    <div class="step-line"></div>
-    <div class="step">
-      <div class="step-num">2</div>
-      <div class="step-text">
-        <h3>We Show Up</h3>
-        <p>Our crew arrives on time with everything needed.</p>
-      </div>
-    </div>
-    <div class="step-line"></div>
-    <div class="step">
-      <div class="step-num">3</div>
-      <div class="step-text">
-        <h3>Fresh Results</h3>
-        <p>Walk outside to a home that looks brand new.</p>
-      </div>
+    <div class="top-photos">
+        <button type="button" class="photo" data-full="imgs/wash-siding-2_after.jpg">
+          <img src="imgs/wash-siding-2_after-800.webp" alt="The same side of the house after washing: the white siding and chimney are clean, with the green streaks gone." width="800" height="1067">
+          <span class="photo-tag">After</span>
+        </button>
+        <button type="button" class="photo" data-full="imgs/wash-siding-2_before.jpg">
+          <img src="imgs/wash-siding-2_before-800.webp" alt="White vinyl siding on the side of a two-story house and its tall chimney, with patches of green streaks across the walls and the chimney." width="800" height="1067">
+          <span class="photo-tag">Before</span>
+        </button>
     </div>
   </div>
 </section>
 
-<section class="services-section" id="services">
-  <div class="section-label">Services</div>
-  <h2 class="section-title">What we do</h2>
-  <!-- Four services, 2x2 on desktop, one column on phones.
-       Cards with job photos open the before/after popup (openModal in script.js);
-       the others are plain links to the quote page. -->
-  <div class="service-cards">
-    <!-- Popup card: role/tabindex make it reachable with Tab; script.js opens it on Enter or Space -->
-    <div class="service-card" role="button" tabindex="0" aria-haspopup="dialog"
-         onclick="openModal('pressure')">
-      <div class="service-icon">
-        <!-- droplet -->
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+<!-- Trust strip: only claims the site already made.
+     TODO(kujo): add the Google rating with a link to the profile, and "Insured", once the owner confirms both. -->
+<section class="strip" aria-label="What to expect">
+  <ul>
+    <li><strong>Free</strong> estimates</li>
+    <li><strong>24-hour</strong> quote turnaround</li>
+    <li><strong>No</strong> contracts</li>
+    <li><strong>Locally</strong> owned and operated</li>
+  </ul>
+</section>
+
+<!-- Services. Cards with job photos jump to the gallery; the others go to the quote page.
+     TODO(kujo): junk removal and permanent lighting need a real job photo each. -->
+<section class="band band--gray" id="services">
+  <div class="wrap">
+    <h2 class="section-title">What we do</h2>
+    <div class="svcs">
+    <a class="svc svc--wash" href="#work">
+      <div class="svc-top"><img src="imgs/wash-porch_after-800.webp" alt="" width="800" height="1067" loading="lazy"></div>
+      <div class="svc-body">
+        <h3>Pressure Washing</h3>
+        <p>Patios, walkways, and siding. High pressure where it's safe, soft wash where it's not.</p>
+        <span class="svc-cta">See the results</span>
       </div>
-      <h3>Pressure Washing</h3>
-      <p>Patios, walkways, and siding — high pressure where it's safe, soft wash where it's not.</p>
-      <div class="card-cta">Learn more</div>
-    </div>
-    <!-- Popup card -->
-    <div class="service-card" role="button" tabindex="0" aria-haspopup="dialog"
-         onclick="openModal('landscaping')">
-      <div class="service-icon">
-        <!-- sprout -->
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-      </div>
-      <h3>Landscaping</h3>
-      <p>Yard and landscaping work around your home. Tell us what you need and we'll put together a quote.</p>
-      <div class="card-cta">Learn more</div>
-    </div>
-    <!-- Link card: no photos yet, so the whole card goes to the quote page -->
-    <a class="service-card" href="quote.html">
-      <div class="service-icon">
-        <!-- truck -->
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
-      </div>
-      <h3>Junk Removal</h3>
-      <p>Got stuff that needs to go? Tell us what it is and we'll put together a quote.</p>
-      <div class="card-cta">Ask about it</div>
     </a>
-    <!-- Link card -->
-    <a class="service-card" href="quote.html">
-      <div class="service-icon">
-        <!-- lightbulb -->
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+    <a class="svc svc--land" href="#work-landscaping">
+      <div class="svc-top"><img src="imgs/landscape-wall_after-800.webp" alt="" width="800" height="1067" loading="lazy"></div>
+      <div class="svc-body">
+        <h3>Landscaping</h3>
+        <p>Yard and landscaping work around your home. Tell us what you need and we'll put together a quote.</p>
+        <span class="svc-cta">See the results</span>
       </div>
-      <h3>Permanent Lighting</h3>
-      <p>Permanent exterior lighting for your home. Ask us about options.</p>
-      <div class="card-cta">Ask about it</div>
     </a>
+    <a class="svc svc--junk" href="quote.html">
+      <div class="svc-top"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+      <div class="svc-body">
+        <h3>Junk Removal</h3>
+        <p>Got stuff that needs to go? Tell us what it is and we'll put together a quote.</p>
+        <span class="svc-cta">Ask about it</span>
+      </div>
+    </a>
+    <a class="svc svc--light" href="quote.html">
+      <div class="svc-top"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg></div>
+      <div class="svc-body">
+        <h3>Permanent Lighting</h3>
+        <p>Permanent exterior lighting for your home. Ask us about options.</p>
+        <span class="svc-cta">Ask about it</span>
+      </div>
+    </a>
+    </div>
   </div>
 </section>
 
-<section class="about-section" id="about">
-  <div class="about-inner">
-    <div class="about-content">
-      <div class="section-label">About</div>
+<!-- Before and after gallery. Each photo opens full size (openLightbox in script.js). -->
+<section class="band" id="work">
+  <div class="wrap">
+    <h2 class="section-title">Before and after</h2>
+    <p class="lead">Real jobs, our own photos. Tap any one to see it full size.</p>
+    <div class="jobs">
+    <figure class="job">
+      <div class="job-pair">
+        <button type="button" class="photo" data-full="imgs/wash-pavers_before.jpg">
+          <img src="imgs/wash-pavers_before-800.webp" alt="Curved paver walkway between a lawn and garden beds, with weeds growing up between the pavers." width="800" height="1067" loading="lazy">
+          <span class="photo-tag">Before</span>
+        </button>
+        <button type="button" class="photo" data-full="imgs/wash-pavers_after.jpg">
+          <img src="imgs/wash-pavers_after-800.webp" alt="The same paver walkway after cleaning: the weeds between the pavers are gone and the pavers are freshly washed." width="800" height="1067" loading="lazy">
+          <span class="photo-tag">After</span>
+        </button>
+      </div>
+      <figcaption><strong>Paver walkway</strong> Pressure washing</figcaption>
+    </figure>
+    <figure class="job">
+      <div class="job-pair">
+        <button type="button" class="photo" data-full="imgs/wash-porch_before.jpg">
+          <img src="imgs/wash-porch_before-800.webp" alt="Concrete front porch and steps outside green double doors, dull grey with dark stains and green patches." width="800" height="1067" loading="lazy">
+          <span class="photo-tag">Before</span>
+        </button>
+        <button type="button" class="photo" data-full="imgs/wash-porch_after.jpg">
+          <img src="imgs/wash-porch_after-800.webp" alt="The same porch and steps after washing: the concrete is lighter and even in color, with the dark stains gone." width="800" height="1067" loading="lazy">
+          <span class="photo-tag">After</span>
+        </button>
+      </div>
+      <figcaption><strong>Front porch</strong> Pressure washing</figcaption>
+    </figure>
+    <figure class="job">
+      <div class="job-pair">
+        <button type="button" class="photo" data-full="imgs/wash-siding-2_before.jpg">
+          <img src="imgs/wash-siding-2_before-800.webp" alt="White vinyl siding on the side of a two-story house and its tall chimney, with patches of green streaks across the walls and the chimney." width="800" height="1067" loading="lazy">
+          <span class="photo-tag">Before</span>
+        </button>
+        <button type="button" class="photo" data-full="imgs/wash-siding-2_after.jpg">
+          <img src="imgs/wash-siding-2_after-800.webp" alt="The same side of the house after washing: the white siding and chimney are clean, with the green streaks gone." width="800" height="1067" loading="lazy">
+          <span class="photo-tag">After</span>
+        </button>
+      </div>
+      <figcaption><strong>House siding</strong> Pressure washing</figcaption>
+    </figure>
+    <figure class="job" id="work-landscaping">
+      <div class="job-pair">
+        <button type="button" class="photo" data-full="imgs/landscape-wall_before.jpg">
+          <img src="imgs/landscape-wall_before-800.webp" alt="Small bed under two gas meters against a brick wall, edged with a row of worn, mossy concrete blocks and loose broken bricks." width="800" height="1067" loading="lazy">
+          <span class="photo-tag">Before</span>
+        </button>
+        <button type="button" class="photo" data-full="imgs/landscape-wall_after.jpg">
+          <img src="imgs/landscape-wall_after-800.webp" alt="The same bed after: a new two-row wall of light grey split-face blocks now edges it." width="800" height="1067" loading="lazy">
+          <span class="photo-tag">After</span>
+        </button>
+      </div>
+      <figcaption><strong>Garden bed wall</strong> Landscaping</figcaption>
+    </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Why us, and the three steps beside it.
+     TODO(kujo): "Meet the owner" goes above this once there's a photo, a first name and a line in the owner's words.
+     TODO(kujo): Google reviews go below it once real ones exist, with permission and a link to each. -->
+<section class="band band--gray" id="why">
+  <div class="wrap why">
+    <div>
       <h2 class="section-title">Why Fresh Wash?</h2>
-      <p class="about-text">
-        Fresh Wash is a locally owned exterior services company dedicated to making your home look its best from the outside in. Today that means pressure washing, landscaping, junk removal, and permanent lighting.
-        <br><br>
-        We're reliable, affordable, and obsessed with results. No contracts, no hassle — just a cleaner home.
-      </p>
+      <dl class="reasons">
+        <dt>The right pressure for the surface</dt>
+        <dd>High pressure for concrete and pavers, soft wash for siding, wood, and more delicate areas.</dd>
+        <dt>You don't have to be home</dt>
+        <dd>As long as we can get to the area, we'll do the work and send you before and after photos.</dd>
+        <dt>No contracts, no hassle</dt>
+        <dd>Get a free quote, and decide from there.</dd>
+      </dl>
     </div>
-    <div class="about-stats">
-      <div class="stat-card">
-        <div class="stat-num">Free</div>
-        <div class="stat-label">Estimates</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-num">No</div>
-        <div class="stat-label">Contracts</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-num">Local</div>
-        <div class="stat-label">Owned & Operated</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-num">24hr</div>
-        <div class="stat-label">Quote Turnaround</div>
-      </div>
+    <div class="steps-card">
+      <h2>How it works</h2>
+      <ol>
+        <li><h3>Get in touch</h3><p>Call, text, or email and tell us what you need.</p></li>
+        <li><h3>We show up</h3><p>Our crew arrives on time with everything needed.</p></li>
+        <li><h3>Fresh results</h3><p>Walk outside to a home that looks brand new.</p></li>
+      </ol>
+      <a href="quote.html" class="btn-primary">Get a Free Quote</a>
     </div>
   </div>
 </section>
 
-<section class="faq-section" id="faq">
-  <div class="section-label">FAQ</div>
-  <h2 class="section-title">Common questions</h2>
+<section class="band" id="faq">
+  <div class="wrap faq-wrap">
+    <h2 class="section-title">Common questions</h2>
   <!-- Each question is a keyboard-focusable toggle (Enter/Space handled in script.js);
        toggleFaq keeps aria-expanded in sync and sizes the open answer to fit its text. -->
   <div class="faq-list">
@@ -239,61 +285,24 @@
       <div class="faq-answer" id="faq-a5">We currently service Oakland County. Reach out and we'll let you know if we cover your neighborhood — we're always expanding.</div>
     </div>
   </div>
-</section>
-
-<section class="contact-section" id="contact">
-  <div class="section-label">Socials</div>
-  <h2 class="section-title">Follow our work</h2>
-  <p class="contact-subtitle">Before & afters, results, and updates — see what we've been up to.</p>
-  <div class="contact-grid">
-
-    <a href="https://facebook.com/freshwashmi" target="_blank" rel="noopener" class="contact-card contact-card--facebook">
-      <div class="contact-icon">
-        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
-      </div>
-      <div class="contact-info">
-        <span class="contact-method">Facebook</span>
-        <span class="contact-detail">@freshwashmi</span>
-      </div>
-    </a>
-
-    <a href="https://instagram.com/freshwashmi" target="_blank" rel="noopener" class="contact-card contact-card--instagram">
-      <div class="contact-icon">
-        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-      </div>
-      <div class="contact-info">
-        <span class="contact-method">Instagram</span>
-        <span class="contact-detail">@freshwashmi</span>
-      </div>
-    </a>
-
-    <a href="https://tiktok.com/@freshwashmi" target="_blank" rel="noopener" class="contact-card contact-card--tiktok">
-      <div class="contact-icon">
-        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z"/></svg>
-      </div>
-      <div class="contact-info">
-        <span class="contact-method">TikTok</span>
-        <span class="contact-detail">@freshwashmi</span>
-      </div>
-    </a>
-
-    <a href="https://youtube.com/@freshwashmi" target="_blank" rel="noopener" class="contact-card contact-card--youtube">
-      <div class="contact-icon">
-        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
-      </div>
-      <div class="contact-info">
-        <span class="contact-method">YouTube</span>
-        <span class="contact-detail">@freshwashmi</span>
-      </div>
-    </a>
-
   </div>
 </section>
 
-<section class="cta-section">
+<!-- Final call to action, with the phone number for people who would rather call -->
+<section class="cta-section" id="contact">
   <h2>Ready for a fresh start?</h2>
-  <p>Get a free, no-pressure quote with a click of a button.</p>
-  <a href="quote.html" class="btn-primary">Get My Free Quote</a>
+  <p>Tell us what you need done and we'll get back to you within 24 hours.</p>
+  <div class="end-ctas">
+    <a href="quote.html" class="btn-primary">Get My Free Quote</a>
+    <a href="tel:+12484038104" class="end-phone"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.87a16 16 0 0 0 5.14 5.14l1.96-1.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.02z"/></svg>(248) 403-8104</a>
+  </div>
+  <div class="follow">
+    <span>Follow our work</span>
+      <a href="https://facebook.com/freshwashmi" target="_blank" rel="noopener"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>Facebook</a>
+      <a href="https://instagram.com/freshwashmi" target="_blank" rel="noopener"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>Instagram</a>
+      <a href="https://tiktok.com/@freshwashmi" target="_blank" rel="noopener"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z"/></svg>TikTok</a>
+      <a href="https://youtube.com/@freshwashmi" target="_blank" rel="noopener"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>YouTube</a>
+  </div>
 </section>
 
 </main>
@@ -311,23 +320,10 @@
   <div><a href="https://createdbykujo.dev">Built by createdbykujo</a></div>
 </footer>
 
-<!-- lightbox: shows one popup photo full size, reusing that photo's alt text -->
+<!-- lightbox: shows one gallery photo full size, reusing that photo's alt text -->
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Full-size photo" onclick="closeLightbox()">
   <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close photo">&times;</button>
   <img id="lightboxImg" src="" alt="" onclick="event.stopPropagation()">
-</div>
-
-<!-- service popup: openModal() in script.js fills in the icon, text and before/after rows -->
-<div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
-  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" onclick="event.stopPropagation()">
-    <button class="modal-close" onclick="closeModal()" aria-label="Close">&times;</button>
-    <div class="modal-icon" id="modalIcon"></div>
-    <h3 id="modalTitle"></h3>
-    <p class="modal-desc" id="modalDesc"></p>
-    <!-- One row (a before and an after) per photo pair -->
-    <div class="modal-beforeafter" id="modalPhotos"></div>
-    <a href="quote.html" class="btn-primary">Get a Free Quote</a>
-  </div>
 </div>
 
 <script src="script.js"></script>
